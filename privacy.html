@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="referrer" content="no-referrer">
+  <title>Privacy policy | Offcut &amp; Repeat: Wallpaper</title>
+  <script>
+    function openChinesePage() {
+      if (location.hash === "#zh") location.replace("privacy-zh.html");
+    }
+    window.addEventListener("hashchange", openChinesePage);
+    openChinesePage();
+  </script>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="alternate" hreflang="en" href="privacy.html">
+  <link rel="alternate" hreflang="zh-Hans" href="privacy-zh.html">
+</head>
+<body>
+  <a href="#main" class="skip">Skip to content</a>
+  <header class="wrap">
+    <a class="brand" href="index.html" lang="en">Offcut &amp; Repeat<span>: Wallpaper</span></a>
+    <nav aria-label="Main">
+      <a href="index.html">Support</a>
+      <a href="privacy.html" aria-current="page">Privacy policy</a>
+      <a href="#issues">Privacy contact</a>
+      <a class="language" href="privacy-zh.html" lang="zh-Hans" hreflang="zh-Hans">简体中文</a>
+    </nav>
+  </header>
+  <main id="main" tabindex="-1">
+    <div class="blueprint">
+      <div class="wrap hero">
+        <div>
+          <h1>Privacy policy</h1>
+          <p class="intro">How the app uses project files and purchase information, what happens when you share a file, and how to contact support about your data.</p>
+        </div>
+        <div class="sample" aria-hidden="true">
+          <div class="dimension"></div>
+          <div class="panel"><i></i><i></i><i></i></div>
+          <div class="panel"><i></i><i></i><i></i><i></i></div>
+          <div class="panel"><i></i><i></i><i></i></div>
+        </div>
+      </div>
+    </div>
+    <div class="wrap layout">
+      <nav class="contents" aria-label="On this page">
+        <p>On this page</p>
+        <a href="#app">Data used for planning</a>
+        <a href="#projects">Local files and backups</a>
+        <a href="#store">Apple and StoreKit</a>
+        <a href="#exports">Files you export or share</a>
+        <a href="#issues">Email and public support</a>
+        <a href="#hosting">Website hosting and logs</a>
+        <a href="#review">Developer and policy dates</a>
+      </nav>
+      <div class="body">
+        <section aria-labelledby="app">
+          <h2 id="app" tabindex="-1">Data used for planning</h2>
+          <p>The app can calculate cutting plans offline on your device. It uses offcut lengths, the pattern repeat, starting phases and each strip’s finished height, wall position and trims to match the pattern.</p>
+          <p>With wall position validation off, the calculation uses the target phase q you enter manually and ignores the wall position fields. Their values may still appear in saved projects and JSON backups.</p>
+          <p>Projects saved in the app’s private library are stored on your device and include names and measurements. Consider using a job code to avoid putting a client’s name in a project or backup.</p>
+        </section>
+        <section aria-labelledby="projects">
+          <h2 id="projects" tabindex="-1">Local files and backups</h2>
+          <p><strong>Private project library.</strong> When you remove a project, the original file normally moves to “Removed” on your device. Removing the project does not permanently erase the file. Do not rely on automatic cleanup.</p>
+          <p>“Move to Files” moves the full JSON file for the copy you select in the project library. That copy may be older and excludes your current unsaved edits. The destination is configured for system file sharing. Access depends on device settings. Moving the file does not permanently erase it.</p>
+          <p><strong>Recovery copies.</strong> The app may try to save a separate private copy only if it cannot verify a move to “Removed”, a restore or a move to “Files”. This excludes ordinary save and backup errors. The copy may fail to save or may not be recoverable.</p>
+          <p>An interruption can leave incomplete or unverified files. Discarding a temporary copy in memory does not erase files already written.</p>
+          <p><strong>Local JSON backups.</strong> A full backup includes the project name, measurements and hidden inputs. The local backup folder is separate from the private library and configured for system file sharing. Device settings affect access.</p>
+          <p>To reopen an external backup, first copy the compatible JSON file back into <strong lang="en">RollMatch Backups</strong>. Then open it from <strong lang="en">Local backups</strong> in the app. Direct import from other locations is unavailable.</p>
+          <p><strong>Device backups and file protection.</strong> A local app backup and a system device backup are different types of backup. When preparing the private library and local backup folders, the app asks the system to exclude both from device backups. If that setting fails, files in those folders may be included.</p>
+          <p>The app also requests system file protection when writing new project files, recovery copies and local backups. That request can fail. Older files and files you move, export or copy may have different protection and backup settings.</p>
+        </section>
+        <section aria-labelledby="store">
+          <h2 id="store" tabindex="-1">Apple and StoreKit</h2>
+          <p>Apple handles App Store purchases. To determine which features are available, the app automatically checks purchase entitlements through StoreKit at launch and when it returns to the foreground. It also listens for transaction updates. Both can happen without you initiating a purchase or restoring purchases.</p>
+          <p>When you open Pro, the app tries to get product information and prices from StoreKit. It skips a duplicate request while that information is loading. The system determines whether network access is needed.</p>
+          <p>The app uses product and transaction identifiers, revocation status and purchase entitlements to determine whether Pro is available to you. StoreKit may communicate with Apple over the network when checking purchases or restoring access.</p>
+        </section>
+        <section aria-labelledby="exports">
+          <h2 id="exports" tabindex="-1">Files you export or share</h2>
+          <p><strong>TXT cutting sheet.</strong> The text includes dimensions, cut positions, cutting instructions and calculation statistics. It omits the project name by default. If you’ve entered a name, you can include it. A TXT file cannot reopen a project. The final filename may vary with your choices and file provider.</p>
+          <p>Check the contents, filename, destination and access before sharing. Your chosen provider may send, sync or back up files over the network. Recipients may keep copies. Moving a project to “Removed” or “Files” does not permanently erase the file or delete existing exports.</p>
+        </section>
+        <section aria-labelledby="issues">
+          <h2 id="issues" tabindex="-1">Email and public support</h2>
+          <p><strong>Email.</strong> For support or to request access, correction or deletion of personal information, contact <a href="mailto:hillyson@qq.com">hillyson@qq.com</a>. The link fills in only the recipient. You decide whether to send a message and what to include. If you send it, the recipient and email providers may process your email address, message and attachments. Include only what is needed to explain your request.</p>
+          <aside><h3>Keep private details out of Issues</h3><p><a href="https://github.com/hillyson/offcut-repeat-support/issues">GitHub Issues</a> is public. GitHub may process your account information and submissions. Anyone can read posts and attachments. To post, you need a GitHub account and must sign in. Use made-up measurements. Keep personal details, screenshots containing private information, project files, transaction details, receipts, account identifiers and credentials out of public posts.</p></aside>
+        </section>
+        <section aria-labelledby="hosting">
+          <h2 id="hosting" tabindex="-1">Website hosting and logs</h2>
+          <p>When you visit a hosted page, the host may receive a request and record access logs. If this site uses GitHub Pages, visits may appear in its security logs even if you never post an issue. Opening Issues sends a separate request to GitHub.</p>
+          <p>On the English pages, a local script reads only the URL fragment. If it matches <code>#zh</code> exactly, the browser opens the corresponding Chinese page. This can trigger another page request. The script does not store or report the fragment.</p>
+        </section>
+        <section aria-labelledby="review">
+          <h2 id="review" tabindex="-1">Developer and policy dates</h2>
+          <p>This policy covers Offcut &amp; Repeat: Wallpaper, developed by Haoyu Cai, and its support site. For questions, use the <a href="#issues">privacy contact above</a>.</p>
+          <p data-publication-date>This version is updated and takes effect on the date it is published.</p>
+        </section>
+      </div>
+    </div>
+  </main>
+  <footer class="wrap">
+    <p>Developer · Haoyu Cai</p>
+    <nav aria-label="Footer">
+      <a href="index.html">Support</a>
+      <a class="language" href="privacy-zh.html" lang="zh-Hans" hreflang="zh-Hans">简体中文</a>
+      <a href="#main">Back to top</a>
+    </nav>
+  </footer>
+</body>
+</html>

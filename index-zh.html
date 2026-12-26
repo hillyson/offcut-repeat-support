@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="referrer" content="no-referrer">
+  <title>使用支持 | Offcut &amp; Repeat: Wallpaper</title>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="alternate" hreflang="en" href="index.html">
+  <link rel="alternate" hreflang="zh-Hans" href="index-zh.html">
+</head>
+<body>
+  <a href="#main" class="skip">跳到正文</a>
+  <header class="wrap">
+    <a class="brand" href="index-zh.html" lang="en">Offcut &amp; Repeat<span>: Wallpaper</span></a>
+    <nav aria-label="主导航">
+      <a href="index-zh.html" aria-current="page">使用支持</a>
+      <a href="privacy-zh.html">隐私政策</a>
+      <a href="#support">获取帮助</a>
+      <a class="language" href="index.html" lang="en" hreflang="en">English</a>
+    </nav>
+  </header>
+  <main id="main" tabindex="-1">
+    <div class="blueprint">
+      <div class="wrap hero">
+        <div>
+          <h1>用壁纸余料规划墙幅裁切</h1>
+          <p class="intro">下剪前先测量余料、核对花纹。这里也能查到项目备份、Pro 购买和恢复权益的帮助。</p>
+        </div>
+        <div class="sample" aria-hidden="true">
+          <div class="dimension"></div>
+          <div class="panel"><i></i><i></i><i></i></div>
+          <div class="panel"><i></i><i></i><i></i><i></i></div>
+          <div class="panel"><i></i><i></i><i></i></div>
+        </div>
+      </div>
+    </div>
+    <div class="wrap layout">
+      <nav class="contents" aria-label="本页目录">
+        <p>本页目录</p>
+        <a href="#measure">测量壁纸</a>
+        <a href="#match">核对对花方式</a>
+        <a href="#plan">读懂裁切方案</a>
+        <a href="#files">项目与文件</a>
+        <a href="#purchases">购买与权益恢复</a>
+        <a href="#support">获取帮助</a>
+      </nav>
+      <div class="body">
+        <section aria-labelledby="measure">
+          <h2 id="measure" tabindex="-1">测量壁纸</h2>
+          <ol>
+            <li>核对厂家卷标，按图案、批次、幅宽和铺贴方向将余料分组。避开破损处，标出可用顶端，从这里向下量出连续可用长度。</li>
+            <li>选一个花纹参照点，沿同一纵线向下量到下一个相同点，得到纵向循环长 R。所有余料都用相同的单位和参照点。</li>
+            <li>从每段余料的可用顶端向下量到下一个参照点。用 R 减去这段距离，得到起始相位。若顶端正好在参照点上，填零。</li>
+          </ol>
+          <p><strong>示例。</strong>循环长为 64 cm，参照点在顶端下方 14 cm，起始相位就是 50 cm。无法确定相位时，暂时不用这段余料。</p>
+        </section>
+        <section aria-labelledby="match">
+          <h2 id="match" tabindex="-1">核对对花方式</h2>
+          <p><strong>直对。</strong>相邻条幅的花纹在接缝两侧等高对齐。</p>
+          <p><strong>半错对。</strong>分别核对卷标上的循环长和错移量。只有相邻条幅的错移量恰为 R/2 才适用。循环长为 64 cm 时，错移量必须是 32 cm。其他错移量请勿近似套用。</p>
+        </section>
+        <section aria-labelledby="plan">
+          <h2 id="plan" tabindex="-1">读懂裁切方案</h2>
+          <ol>
+              <li>从左数实际墙列，空列也计入。从共同水平线向下量到各幅成品顶边，分别记录成品净高、上裁边和下裁边。</li>
+              <li>核对裁去上边后成品顶端的目标相位。毛坯长度 = 成品净高 + 上裁边 + 下裁边。每处裁边只计一次。</li>
+              <li>逐幅核对来源余料。裁切坐标从该段余料的原可用顶端向下量起。为对花而在裁切前弃去的长度与上下裁边分开计算。</li>
+            </ol>
+          <aside><h3>下剪前先试拼</h3><p>模型仅供规划。请核对厂家说明、实物尺寸、颜色、批次和铺贴方向，把相邻条幅并排试拼，沿整条接缝目视检查。花纹或尺寸有偏差时请先停下复核。</p></aside>
+        </section>
+        <section aria-labelledby="files">
+          <h2 id="files" tabindex="-1">项目与文件</h2>
+          <p><strong>请手动保存修改。</strong>移动项目前，先核对选中的副本是否正确。</p>
+          <p>关闭墙位校验后，计算仍使用你手动填写的目标相位 q。墙位字段不参与计算，但其值仍可能保存在项目和 JSON 备份中。</p>
+          <p>使用「移至文件」时，应用会把所选项目库副本的完整 JSON 文件移到已配置系统文件共享的目录。所选副本可能是较早的版本，不含当前未保存的编辑。实际能否访问取决于设备设置。</p>
+          <p>移至「已移除」后，原文件仍留在设备上。这两种移动都不会永久擦除文件，也不会删除已有导出。</p>
+          <p>打开<strong>「项目」</strong>，选择<strong>「备份当前草稿」</strong>，创建当前草稿的 JSON 备份。</p>
+          <p><strong>卸载前另存备份。</strong>请把完整的 JSON 备份复制到应用存储目录以外的位置，确认复制成功。设备备份未必包含此文件。JSON 含项目名、尺寸和隐藏输入，请核对谁能访问。</p>
+          <p>要重新打开外部备份，先将兼容的 JSON 文件复制回 <strong lang="en">RollMatch Backups</strong> 文件夹，再从应用内的<strong>「项目」→「本机备份」</strong>打开。应用不支持从其他位置直接导入。详见<a href="privacy-zh.html#projects">文件保护与恢复副本</a>。</p>
+          <p><strong>TXT 下料单。</strong>正文含尺寸、裁切坐标、下料指令和计算统计。默认不含项目名，已填写名称时可选择包含。TXT 不能用于重新打开项目。分享前请核对内容、文件名和目标位置。</p>
+        </section>
+        <section aria-labelledby="purchases">
+          <h2 id="purchases" tabindex="-1">购买与权益恢复</h2>
+          <p><strong>购买 Pro。</strong>打开 Pro 页面时，应用会尝试向 StoreKit 查询商品信息和价格。加载期间会跳过重复查询。是否联网取决于系统。App Store 购买由 Apple 处理。确认购买前，请核对商店显示的价格、币种和条款。</p>
+          <p><strong>已购买但未解锁？</strong>请使用应用内的恢复购买功能，检查是否有符合条件的购买项目。若仍未解锁，请勿重复付款。你可以<a href="#support">联系支持</a>并描述页面提示。账单或退款问题请咨询 Apple 支持。</p>
+          <p>了解<a href="privacy-zh.html#store">应用如何查询 Pro 价格和购买权益</a>。</p>
+        </section>
+        <section aria-labelledby="support">
+          <h2 id="support" tabindex="-1">获取帮助</h2>
+          <p><strong>邮件支持。</strong>如需应用支持或提出隐私请求，请联系 <a href="mailto:hillyson@qq.com">hillyson@qq.com</a>，无需 GitHub 账号。反馈技术问题时可附应用和系统版本、操作步骤及实际结果。仅提供必要信息，请勿发送密码或验证码。</p>
+          <aside><h3>GitHub Issues 是公开的</h3><p>任何人都能查看帖子和附件。发帖需要 GitHub 账号并登录。请使用虚构尺寸，勿公开个人资料、含隐私信息的截图、项目文件、交易详情、收据、账户标识或凭据。</p></aside>
+          <p><a class="action" href="https://github.com/hillyson/offcut-repeat-support/issues">打开公开的 GitHub Issues</a></p>
+        </section>
+      </div>
+    </div>
+  </main>
+  <footer class="wrap">
+    <p>开发者 · Haoyu Cai</p>
+    <nav aria-label="页尾导航">
+      <a href="privacy-zh.html">隐私政策</a>
+      <a class="language" href="index.html" lang="en" hreflang="en">English</a>
+      <a href="#main">回到顶部</a>
+    </nav>
+  </footer>
+</body>
+</html>

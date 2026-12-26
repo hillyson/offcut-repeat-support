@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="referrer" content="no-referrer">
+  <title>Support | Offcut &amp; Repeat: Wallpaper</title>
+  <script>
+    function openChinesePage() {
+      if (location.hash === "#zh") location.replace("index-zh.html");
+    }
+    window.addEventListener("hashchange", openChinesePage);
+    openChinesePage();
+  </script>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="alternate" hreflang="en" href="index.html">
+  <link rel="alternate" hreflang="zh-Hans" href="index-zh.html">
+</head>
+<body>
+  <a href="#main" class="skip">Skip to content</a>
+  <header class="wrap">
+    <a class="brand" href="index.html" lang="en">Offcut &amp; Repeat<span>: Wallpaper</span></a>
+    <nav aria-label="Main">
+      <a href="index.html" aria-current="page">Support</a>
+      <a href="privacy.html">Privacy policy</a>
+      <a href="#support">Get help</a>
+      <a class="language" href="index-zh.html" lang="zh-Hans" hreflang="zh-Hans">简体中文</a>
+    </nav>
+  </header>
+  <main id="main" tabindex="-1">
+    <div class="blueprint">
+      <div class="wrap hero">
+        <div>
+          <h1>Plan cuts from wallpaper offcuts</h1>
+          <p class="intro">Measure offcuts and check the pattern before cutting. Find help with saved projects, Pro purchases and restoring access.</p>
+        </div>
+        <div class="sample" aria-hidden="true">
+          <div class="dimension"></div>
+          <div class="panel"><i></i><i></i><i></i></div>
+          <div class="panel"><i></i><i></i><i></i><i></i></div>
+          <div class="panel"><i></i><i></i><i></i></div>
+        </div>
+      </div>
+    </div>
+    <div class="wrap layout">
+      <nav class="contents" aria-label="On this page">
+        <p>On this page</p>
+        <a href="#measure">Measure the wallpaper</a>
+        <a href="#match">Check the match</a>
+        <a href="#plan">Read a cutting plan</a>
+        <a href="#files">Projects and files</a>
+        <a href="#purchases">Purchases and restoration</a>
+        <a href="#support">Get help</a>
+      </nav>
+      <div class="body">
+        <section aria-labelledby="measure">
+          <h2 id="measure" tabindex="-1">Measure the wallpaper</h2>
+          <ol>
+            <li>Check the label. Group offcuts by pattern, batch, width and hanging direction. Avoid damaged areas. Mark the usable top and measure the continuous usable length from there.</li>
+            <li>Pick a reference point on the pattern. Measure straight down to the next identical point to find the vertical repeat R. Use the same units and reference point throughout.</li>
+            <li>Measure down from each usable top to the next reference point. Subtract this distance from R to get the starting phase. If the top is already at the reference point, enter zero.</li>
+          </ol>
+          <p><strong>Example.</strong> For a 64 cm repeat and a reference point 14 cm below the top, the starting phase is 50 cm. If you can’t establish the phase, set that offcut aside.</p>
+        </section>
+        <section aria-labelledby="match">
+          <h2 id="match" tabindex="-1">Check the match</h2>
+          <p><strong>Straight match.</strong> The pattern lines up at the same height across the seam.</p>
+          <p><strong>Half-drop.</strong> Check both repeat and offset on the label. Use half-drop only when adjacent strips are offset by exactly R/2. For a 64 cm repeat the offset must be 32 cm. Don’t round other offsets to fit.</p>
+        </section>
+        <section aria-labelledby="plan">
+          <h2 id="plan" tabindex="-1">Read a cutting plan</h2>
+          <ol>
+              <li>Mark the wall columns from the left, counting gaps. Measure down from a common horizontal line to the finished top of each strip. Record the finished height and the top and bottom trims separately.</li>
+              <li>Check the target phase at the finished top after trimming. The blank length equals the finished height plus the top and bottom trims. Count each trim once.</li>
+              <li>Match each strip to its source offcut. Measure cut positions down from that offcut’s original usable top. Count material discarded for pattern alignment separately from the trims.</li>
+            </ol>
+          <aside><h3>Before cutting</h3><p>Use the model for planning only. Check the manufacturer’s instructions, actual dimensions, colour, batch and hanging direction. Dry-match the actual strips side by side and check the entire seam. Stop if the pattern or measurements disagree.</p></aside>
+        </section>
+        <section aria-labelledby="files">
+          <h2 id="files" tabindex="-1">Projects and files</h2>
+          <p><strong>Save changes manually.</strong> Before moving a project, check that you have selected the copy you want.</p>
+          <p>With wall position validation off, the calculation uses the target phase q you enter manually and ignores the wall position fields. Their values may still appear in saved projects and JSON backups.</p>
+          <p>“Move to Files” moves the full JSON file for the copy you select in the project library. That copy may be older and excludes your current unsaved edits. The destination is configured for system file sharing. Access depends on device settings.</p>
+          <p>Moving a project to “Removed” keeps the original on your device. Neither move permanently erases the file or deletes existing exports.</p>
+          <p>In <strong>Projects</strong>, choose <strong>Back up current draft</strong> to create a JSON backup of your current draft.</p>
+          <p><strong>Before uninstalling.</strong> Copy a full JSON backup outside the app’s storage and confirm the copy was saved. A device backup may not include this file. The JSON contains the project name, measurements and hidden inputs. Check who can access it.</p>
+          <p>To reopen an external backup, first copy the compatible JSON file back into <strong lang="en">RollMatch Backups</strong>. Then open it from <strong lang="en">Local backups</strong> in the app. Direct import from other locations is unavailable. See <a href="privacy.html#projects">file protection and recovery copies</a>.</p>
+          <p><strong>TXT cutting sheet.</strong> The text includes dimensions, cut positions, cutting instructions and calculation statistics. It omits the project name by default. If you’ve entered a name, you can include it. A TXT file cannot reopen a project. Check the contents, filename and destination before sharing.</p>
+        </section>
+        <section aria-labelledby="purchases">
+          <h2 id="purchases" tabindex="-1">Purchases and restoration</h2>
+          <p><strong>Buying Pro.</strong> When you open Pro, the app tries to look up products and prices through StoreKit unless they’re already loading. The system determines whether network access is needed. Apple handles App Store purchases. Check the price, currency and terms shown in the store before confirming.</p>
+          <p><strong>Already paid but still locked out of Pro?</strong> Try restoring your purchases in the app to check for eligible purchases. If access is still unavailable, avoid paying again. <a href="#support">Contact support</a> and describe what you see. For billing or refund questions, contact Apple Support.</p>
+          <p>See <a href="privacy.html#store">how the app checks Pro prices and purchase entitlements</a>.</p>
+        </section>
+        <section aria-labelledby="support">
+          <h2 id="support" tabindex="-1">Get help</h2>
+          <p><strong>Email support.</strong> For app help or privacy requests, write to <a href="mailto:hillyson@qq.com">hillyson@qq.com</a>. You don’t need a GitHub account. For a technical issue, include the app and system versions, what you tried and what happened. Share only necessary details. Never send passwords or verification codes.</p>
+          <aside><h3>GitHub Issues is public</h3><p>Anyone can read posts and attachments. To post, you need a GitHub account and must sign in. Use made-up measurements. Keep personal details, screenshots containing private information, project files, transaction details, receipts, account identifiers and credentials out of public posts.</p></aside>
+          <p><a class="action" href="https://github.com/hillyson/offcut-repeat-support/issues">Open public GitHub Issues</a></p>
+        </section>
+      </div>
+    </div>
+  </main>
+  <footer class="wrap">
+    <p>Developer · Haoyu Cai</p>
+    <nav aria-label="Footer">
+      <a href="privacy.html">Privacy policy</a>
+      <a class="language" href="index-zh.html" lang="zh-Hans" hreflang="zh-Hans">简体中文</a>
+      <a href="#main">Back to top</a>
+    </nav>
+  </footer>
+</body>
+</html>
